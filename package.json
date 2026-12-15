@@ -1,0 +1,60 @@
+{
+  "name": "folio-reading-studio",
+  "productName": "Folio",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "main": "dist/desktop/main.cjs",
+  "description": "本地优先的 macOS 阅读工作室",
+  "scripts": {
+    "build": "vite build && node scripts/build-desktop.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "electron .",
+    "e2e": "node tests/desktop.mjs && node tests/ux.mjs && node tests/continuity.mjs && node tests/language-window.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "e2e:packaged": "node tests/packaged.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@zip.js/zip.js": "2.25.1",
+    "cfb": "1.2.2",
+    "dompurify": "3.5.0",
+    "fflate": "0.8.3",
+    "foliate-js": "https://codeload.github.com/johnfactotum/foliate-js/tar.gz/78914aef4466eb960965702401634c2cb348e9b1",
+    "katex": "0.19.1",
+    "lucide-react": "1.83.0",
+    "mammoth": "1.13.0",
+    "marked": "18.3.0",
+    "openai": "7.65.0",
+    "parse5": "8.1.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "rehype-katex": "7.0.1",
+    "remark-math": "6.0.0",
+    "yauzl": "3.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/yauzl": "3.4.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "electron": "45.5.0",
+    "esbuild": "0.28.2",
+    "pdf-lib": "1.17.1",
+    "playwright": "1.65.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "katex": "$katex"
+  }
+}

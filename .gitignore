@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+qa-output/
+.npm-cache/
+.work/
+.DS_Store
+*.tsbuildinfo
+.env*

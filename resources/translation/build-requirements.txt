@@ -1,0 +1,10 @@
+altgraph==0.17.5
+ctranslate2==4.6.2
+macholib==1.16.4
+numpy==2.5.5
+packaging==26.4
+pyinstaller==6.16.0
+pyinstaller-hooks-contrib==2026.10
+PyYAML==6.0.4
+sentencepiece==0.2.1
+setuptools==84.2.1
